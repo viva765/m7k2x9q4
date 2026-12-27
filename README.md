@@ -1,4 +1,5 @@
 # Viva Player（ビバ プレイヤー）
+連絡は、vivachan@muse.ai
 
 Android用の動画プレイヤーです。スマホ、タブレット、Android TVで使えます。
 
